@@ -22,7 +22,7 @@ The unit tests start the REST APIs and the event infrastructure when they start.
 
 There are some issues with the current implementation that need to be manually handled.
 
-1. Docker needs to be running prior to any tests running.
+1. Docker needs to be running prior to any tests running. If you are running another event bus you may need to stop that if it's using the same ports as the event bus testing container.
 1. The solution needs to be compiled in release mode prior to attempting to run any of the unit tests
 1. If the REST APIs are already running then the unit tests will not be able to start new versions of them when they start and you might need to manually stop the processes.  You are looking for processes running the following commands:
 
